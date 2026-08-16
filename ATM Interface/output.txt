@@ -1,0 +1,62 @@
+========================================
+        WELCOME TO JAVA ATM BANK        
+========================================
+Demo accounts:
+  user1 / PIN 1111  (Account ACC1001)
+  user2 / PIN 2222  (Account ACC1002)
+  user3 / PIN 3333  (Account ACC1003)
+========================================
+Enter User ID: Enter PIN: Authentication successful. Welcome, user1!
+
+========== MAIN MENU ==========
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+==============================
+Current balance: $5,000.00
+Choose an option (1-5): 
+========== TRANSACTION HISTORY (this session) ==========
+No transactions yet in this session.
+==========================================================
+
+========== MAIN MENU ==========
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+==============================
+Current balance: $5,000.00
+Choose an option (1-5): Enter amount to withdraw: Withdrawal successful. New balance: $4,900.00
+
+========== MAIN MENU ==========
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+==============================
+Current balance: $4,900.00
+Choose an option (1-5): Enter amount to deposit: Deposit successful. New balance: $4,950.00
+
+========== MAIN MENU ==========
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+==============================
+Current balance: $4,950.00
+Choose an option (1-5): Enter recipient account ID: Enter amount to transfer: Transfer successful. New balance: $4,750.00
+
+========== MAIN MENU ==========
+1. Transaction History
+2. Withdraw
+3. Deposit
+4. Transfer
+5. Quit
+==============================
+Current balance: $4,750.00
+Choose an option (1-5): Thank you for using Java ATM Bank. Goodbye!
